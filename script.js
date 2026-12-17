@@ -35,7 +35,7 @@ const PLANS = {
   },
 };
 const ACCOUNTS = [
-  { id: "paga", label: "Payment Option 1", method: "PAGA", number: "3009102959", name: "Joshua jemegbe" },
+  { id: "moniepoint", label: "Payment Option 1", method: "moniepoint", number: "9036377452", name: "Joshua null jemegbe" },
 ];
 const KEY = "jovia_users_v1";
 const SES = "jovia_session_v1";
