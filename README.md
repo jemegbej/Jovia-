@@ -18,8 +18,8 @@ Open `index.html` in a browser, or enable GitHub Pages on this repository.
 - Gold: ₦15,100
 
 ## Payment
-PAGA  
-3009102959  
+moniepoint bank  
+9036377452  
 Joshua jemegbe
 
 Submitting payment proof does **not** activate the account. An administrator must verify the payment.
